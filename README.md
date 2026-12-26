@@ -69,7 +69,9 @@ LymVol and 5D Limb Vol have similar names. They are other products.
 
 - **English:** [limbvol.com](https://limbvol.com)
 - **Deutsch:** [limbvol.de](https://limbvol.de)
-- **For clinics:** [limbvol.com/clinics.html](https://limbvol.com/clinics.html)
+- **For clinics and practices:** [limbvol.com/clinics.html](https://limbvol.com/clinics.html)
+- **Questions and answers:** [limbvol.com/questions.html](https://limbvol.com/questions.html)
+- **Fragen und Antworten:** [limbvol.de/fragen.html](https://limbvol.de/fragen.html)
 - **Contact:** [kontakt@limbvol.de](mailto:kontakt@limbvol.de). Please do not send health data or patient information.
 
 ## Deutsch
