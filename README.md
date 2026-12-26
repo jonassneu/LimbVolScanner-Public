@@ -1,132 +1,63 @@
 <p align="center">
-  <a href="https://limbvol.de">
+  <a href="https://limbvol.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-      <img src="assets/hero-light.svg" width="100%" alt="LimbVolScanner. Measure limb volume in 3D. Capture a leg’s shape with an iPhone and calculate its volume from a 3D model.">
+      <source media="(prefers-color-scheme: dark)" srcset="https://limbvol.com/brand/limbvol-horizontal-dark.svg">
+      <img src="https://limbvol.com/brand/limbvol-horizontal.svg" width="420" alt="LimbVolScanner">
     </picture>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://limbvol.de">Website</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#how-it-works">How it works</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#validation">Validation</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#pilot-program">Pilot program</a>
-</p>
+# LimbVolScanner
 
-<p align="center">
-  <b>Development prototype.</b> Not CE-marked; not available for clinical use.
-</p>
+LimbVolScanner (short: LimbVol) is an iPhone app prototype for adults diagnosed with lipedema.
+It scans a leg or an arm in 3D with an iPhone Pro and estimates the volume.
+It also has a diary, exercises and a report for the doctor's visit.
 
-<br>
+**You cannot buy or download the app yet.** It has no CE marking. It is not clinically tested. It is not in the German DiGA directory.
 
-<h2 align="center" id="why-3d">Measure the shape itself.</h2>
+**There is no app code here. LimbVolScanner is not open source.**
 
-<p align="center">
-  Tape measurements at a few points estimate volume with simplified geometry.<br>
-  LimbVolScanner captures the leg’s surface in 3D and calculates volume from that shape.
-</p>
+## What the prototype does
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/why-3d-dark.svg">
-    <img src="assets/why-3d-light.svg" width="100%" alt="Current method: tape measurements at a few points, with volume from a geometric approximation. With LimbVolScanner: the whole leg surface is captured, with volume from the 3D surface.">
-  </picture>
-</p>
+- **Diary:** pain, feeling swollen, stocking hours and movement
+- **Exercises:** an animated figure shows them
+- **3D scan:** a leg or an arm, with an iPhone Pro and a second person. The app estimates the volume from the scan
+- **Tape measure:** you can type in circumferences. The app does not turn them into a volume
+- **Report:** for the doctor's visit. You decide who sees it
 
-<p align="center"><sub>Capturing the whole surface does not, by itself, show greater accuracy. Validation still has to show that.</sub></p>
+The app is in German only. A version for lymphedema is planned.
+Entries and scans stay on the iPhone until the user shares something.
 
-<br>
+## Lab test
 
-<h2 align="center" id="how-it-works">Scan. Review. Track.</h2>
+We scanned one rigid, 3D-printed model arm without the hand. We analysed twelve scans again with build 190.
+On average, the volume agreed 99.59% with the design of the model.
 
-<p align="center">
-  A guided scan from the upper thigh to the ankle creates a 3D model and calculates the leg’s volume.
-</p>
+We did the test ourselves, and we also used the same scans to develop the app. It was not done on people. It is not a clinical result and does not apply to legs.
+[All twelve values and the limits](https://limbvol.com/measurement.html)
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-    <img src="assets/how-it-works-light.svg" width="100%" alt="1. Scan the leg: move the iPhone around the leg, from thigh to ankle. 2. Review the volume: see the 3D model and its volume, then save it. 3. Track changes: compare with earlier scans between visits.">
-  </picture>
-</p>
+## Who
 
-<p align="center"><sub>Illustrative screens and values. Not clinical results.</sub></p>
+Jonas Neubauer founded LimbVolScanner in 2026 and builds the app in Oberursel, near Frankfurt, Germany.
 
-<br>
+LymVol and 5D Limb Vol have similar names. They are other products.
 
-<h2 align="center" id="evaluation">Track volume over time.</h2>
+- English: [limbvol.com](https://limbvol.com)
+- Deutsch: [limbvol.de](https://limbvol.de)
+- For clinics: [limbvol.com/clinics.html](https://limbvol.com/clinics.html)
+- Contact: [kontakt@limbvol.de](mailto:kontakt@limbvol.de). Please do not send health data or patient information.
 
-<p align="center">
-  We want to find out how 3D measurements could help track limb-volume changes in:
-</p>
+## Deutsch
 
-<p align="center">
-  <b>Lymphedema</b>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Lipedema</b>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Pre- and post-treatment measurements</b>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Long-term volume monitoring</b>
-</p>
+LimbVolScanner (kurz: LimbVol) ist der Prototyp einer iPhone-App für Erwachsene mit ärztlich festgestelltem Lipödem.
+Er scannt ein Bein oder einen Arm in 3D mit einem iPhone Pro und schätzt das Volumen. Dazu gibt es ein Tagebuch, Übungen und einen Bericht für den Arzttermin.
 
-<br>
+Man kann die App noch nicht kaufen oder laden. Sie hat keine CE-Kennzeichnung, ist noch nicht klinisch geprüft und steht nicht im DiGA-Verzeichnis. Eine Fassung für Lymphödem ist geplant.
 
-<h2 align="center" id="validation">Performance validation is pending.</h2>
+Hier liegt kein App-Code. LimbVolScanner ist nicht Open Source.
 
-<p align="center">
-  Accuracy and repeatability have to be established before any clinical use.
-</p>
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/validation-dark.svg">
-    <img src="assets/validation-light.svg" width="100%" alt="Volume error: not yet published. Repeatability: not yet published. Scan time: under one minute, a development target.">
-  </picture>
-</p>
+Last updated: December 2026 · [Privacy](https://limbvol.com/privacy.html) · [Impressum](https://limbvol.de/impressum.html) · [Datenschutz](https://limbvol.de/datenschutz.html)
 
-<p align="center">
-  Open questions: volume error against a reference method, repeatability across repeated scans,<br>
-  the effect of different operators and capture conditions, and a consistent definition of the measured leg segment.<br>
-  Supported iPhone models and a validated capture protocol are not specified yet.
-</p>
-
-<p align="center">
-  <a href="https://limbvol.de/measurement.html">Read about the measurement approach&nbsp;›</a>
-</p>
-
-<br>
-
-<h2 align="center" id="pilot-program">Interested in testing LimbVolScanner?</h2>
-
-<p align="center">
-  Clinics and researchers can get in touch to discuss a structured evaluation.<br>
-  An inquiry does not enroll anyone in a study or authorize patient use.<br>
-  Any evaluation requires a separate agreement and the applicable regulatory and data-protection arrangements.
-</p>
-
-<p align="center">
-  <a href="https://limbvol.de/#pilot-form"><img src="assets/request-pilot-light.svg" height="48" alt="Request a pilot"></a>
-</p>
-
-<p align="center">
-  or write to <a href="mailto:kontakt@limbvol.de">kontakt@limbvol.de</a>
-</p>
-
-<p align="center">
-  <b>Please do not include patient information or health data.</b>
-</p>
-
-<br>
-<br>
-
-<p align="center">
-  <a href="https://limbvol.de">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/limbvol-logo-dark.svg">
-      <img src="assets/limbvol-logo.svg" width="260" alt="LimbVolScanner">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><b>3D measurement. Real impact.</b></p>
-
-<p align="center">
-  <sub><a href="https://limbvol.de/contact.html">Contact</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://limbvol.de/privacy.html">Privacy</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://limbvol.de/impressum.html">Impressum</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://limbvol.de/datenschutz.html">Datenschutz</a></sub>
-</p>
-
-<p align="center">
-  <sub>© 2026 LimbVolScanner. All rights reserved. No license is granted to use, copy, modify, or distribute the contents of this repository.</sub>
-</p>
+© 2026 LimbVolScanner. All rights reserved. No license is granted to use, copy, modify, or distribute the contents of this repository.
